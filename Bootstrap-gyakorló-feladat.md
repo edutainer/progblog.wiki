@@ -5,7 +5,7 @@ _**Silabusz a "step by step feladatsorozat" készítő beadandó értelmezéséh
 Olyan feladatokból kell egy sorozatot készíteni, melyek arra adnak lehetőséget az olvasóknak, hogy lépésről lépésre gyakorolják a webes fejlesztést.
 
 A felhasznált (és a teams-ben mellékelt) alkalmazás harmadik féltől származó forrásokat (bootstrap, jQuery, ikonok, képek), és a fejlesztő által készített .html, .css és .js fájlokat tartalmaz. A harmadik féltől szármmazó forrásokat természetesen nem módosítjuk, a .html, .css és .js fájlokat felosztjuk egymás (vagyis a csoportok) között.
-A github wiki cikkbe (ide) is csatolni fogom a forrás!
+A github wiki cikkbe (ide) is csatolni fogom a forrást! Bocs, de csak majd! :(
  
 Minden csoport kap egy fájlt, hogy azt a fenti módon "dolgozza fel", vagyis készítsen egy olyan feladatsorozatot, melyet végrahajtva elkészül az említett fájl. Pontosabban fogalmazva, egy azzal azonos funkcionalitású fájl.
  
