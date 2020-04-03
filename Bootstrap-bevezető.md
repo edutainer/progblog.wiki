@@ -122,7 +122,7 @@ _**Szúrjunk be a fenti oszlop elembe, a kártya fölé egy bezárható alert bo
 
 _**Ellenőrizd, hogy minden ablakméret esetén középen jelenik-e meg! Azt is tapasztalnod kell, hogy minél kisebb az ablak, annál nagyobb részét tölti ki a kártya, illetve a felette elhelyezkedő "alert box".**_    
 
-_**Módositsd az alert osztályba is tartozó elem alert-warning osztályát, alert-prinary osztályra!**_    
+_**Módositsd az alert osztályba is tartozó elem alert-warning osztályát, alert-primary osztályra!**_    
 
 ***
 
@@ -164,7 +164,7 @@ _**A **jelszó** bekérésére létrehozott **group label** elemének**_
 placeholder="Password">`    
 `</div>`
 
-### submit" gomb
+### submit gomb
 
 _**A "submit" gomb felirata "Belépés" legyen!**_
 
